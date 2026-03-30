@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+for(let i=0;i<10;i++){
+ let fila = document.createElement("div");
+
+ for(let j=0;j<4;j++){
+  let btn = document.createElement("button");
+  btn.innerHTML="Libre";
+  btn.style.background="green";
+
+  btn.onclick = function(){
+   if(btn.innerHTML=="Ocupado"){
+    alert("Asiento ocupado");
+   }else{
+    btn.innerHTML="Ocupado";
+    btn.style.background="red";
+   }
+  };
+
+  fila.appendChild(btn);
+ }
+ document.body.appendChild(fila);
+}
+</script>
+
+</body>
+</html>

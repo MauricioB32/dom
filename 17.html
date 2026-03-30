@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<table border="1" id="tabla">
+<tr><th>Nombre</th></tr>
+</table>
+
+<button onclick="agregar()">Agregar</button>
+
+<script>
+function agregar(){
+ let tr = document.createElement("tr");
+ tr.innerHTML = "<td>Nuevo</td>";
+ document.getElementById("tabla").appendChild(tr);
+}
+</script>
+
+</body>
+</html>

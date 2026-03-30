@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="txt">Texto cambiando</p>
+
+<script>
+let estado = true;
+
+setInterval(()=>{
+ document.getElementById("txt").style.color = estado ? "red" : "blue";
+ estado = !estado;
+},1000);
+</script>
+
+</body>
+</html>

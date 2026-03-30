@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 1</title>
+</head>
+<body>
+
+    <h2>Cambiar color de fondo</h2>
+
+    <button id="rojo">Rojo</button>
+    <button id="verde">Verde</button>
+    <button id="azul">Azul</button>
+
+    <script>
+        const btnRojo = document.getElementById("rojo");
+        const btnVerde = document.getElementById("verde");
+        const btnAzul = document.getElementById("azul");
+
+        btnRojo.addEventListener("click", function() {
+            document.body.style.backgroundColor = "red";
+        });
+
+        btnVerde.addEventListener("click", function() {
+            document.body.style.backgroundColor = "green";
+        });
+
+        btnAzul.addEventListener("click", function() {
+            document.body.style.backgroundColor = "blue";
+        });
+    </script>
+
+</body>
+</html>

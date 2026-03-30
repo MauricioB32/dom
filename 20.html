@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="hora"></p>
+
+<script>
+setInterval(()=>{
+ let h = new Date();
+ document.getElementById("hora").innerHTML = h.toLocaleTimeString();
+},1000);
+</script>
+
+</body>
+</html>

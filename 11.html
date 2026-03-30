@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="texto">Este es un texto ocultable</p>
+<button onclick="toggle()">Mostrar / Ocultar</button>
+
+<script>
+function toggle(){
+ let t = document.getElementById("texto");
+ t.style.display = (t.style.display === "none") ? "block" : "none";
+}
+</script>
+
+</body>
+</html>

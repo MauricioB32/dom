@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+document.addEventListener("mousemove",(e)=>{
+ let d = document.createElement("div");
+ d.style.width="5px";
+ d.style.height="5px";
+ d.style.background="red";
+ d.style.position="absolute";
+ d.style.left = e.clientX+"px";
+ d.style.top = e.clientY+"px";
+
+ document.body.appendChild(d);
+});
+</script>
+
+</body>
+</html>

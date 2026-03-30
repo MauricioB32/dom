@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="globo" style="font-size:30px;">🎈</p>
+
+<script>
+let size = 30;
+let globo = document.getElementById("globo");
+
+function inflar(e){
+ if(e.key=="ArrowUp") size*=1.1;
+ if(e.key=="ArrowDown") size*=0.9;
+
+ if(size > 100){
+  globo.innerHTML = "💥";
+  window.removeEventListener("keydown", inflar);
+ }
+
+ globo.style.fontSize = size + "px";
+}
+
+window.addEventListener("keydown", inflar);
+</script>
+
+</body>
+</html>

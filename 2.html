@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Conversor USD a COP</h3>
+
+<input type="number" id="dolares" placeholder="Dólares">
+<button onclick="convertir()">Convertir</button>
+
+<p id="resultado"></p>
+
+<script>
+function convertir() {
+    let dolares = document.getElementById("dolares").value;
+    let tasa = 4000; // puedes cambiarla
+    let pesos = dolares * tasa;
+
+    document.getElementById("resultado").innerHTML = 
+        "Pesos: " + pesos;
+}
+</script>
+
+</body>
+</html>

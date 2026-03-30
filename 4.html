@@ -1,0 +1,17 @@
+<input type="number" id="base" placeholder="Base">
+<input type="number" id="altura" placeholder="Altura">
+
+<button onclick="calcular()">Calcular</button>
+
+<p id="area"></p>
+
+<script>
+function calcular() {
+  let base = document.getElementById("base").value;
+  let altura = document.getElementById("altura").value;
+
+  let area = (base * altura) / 2;
+
+  document.getElementById("area").innerHTML = "Área: " + area;
+}
+</script>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<img id="img" src="https://via.placeholder.com/150">
+
+<br><br>
+<button onclick="cambiar()">Cambiar imagen</button>
+
+<script>
+let imgs = [
+ "https://via.placeholder.com/150/ff0000",
+ "https://via.placeholder.com/150/00ff00",
+ "https://via.placeholder.com/150/0000ff"
+];
+
+function cambiar(){
+ let i = Math.floor(Math.random()*imgs.length);
+ document.getElementById("img").src = imgs[i];
+}
+</script>
+
+</body>
+</html>

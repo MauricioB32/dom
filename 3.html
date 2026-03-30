@@ -1,0 +1,28 @@
+<input type="number" id="temp" placeholder="Temperatura">
+<select id="tipo">
+  <option value="C">Celsius</option>
+  <option value="F">Fahrenheit</option>
+  <option value="K">Kelvin</option>
+</select>
+
+<button onclick="convertirTemp()">Convertir</button>
+
+<p id="res"></p>
+
+<script>
+function convertirTemp() {
+  let t = parseFloat(document.getElementById("temp").value);
+  let tipo = document.getElementById("tipo").value;
+  let resultado = "";
+
+  if (tipo === "C") {
+    resultado = "F: " + (t * 9/5 + 32) + " | K: " + (t + 273.15);
+  } else if (tipo === "F") {
+    resultado = "C: " + ((t - 32) * 5/9) + " | K: " + ((t - 32) * 5/9 + 273.15);
+  } else {
+    resultado = "C: " + (t - 273.15) + " | F: " + ((t - 273.15) * 9/5 + 32);
+  }
+
+  document.getElementById("res").innerHTML = resultado;
+}
+</script>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<div id="caja" style="width:100px;height:100px;background:blue;"></div>
+
+<script>
+let caja = document.getElementById("caja");
+
+caja.addEventListener("mousemove",()=>{
+ caja.style.background = "#" + Math.floor(Math.random()*16777215).toString(16);
+});
+
+caja.addEventListener("dblclick",()=>{
+ caja.style.background = "blue";
+});
+</script>
+
+</body>
+</html>
